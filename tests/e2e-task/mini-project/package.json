@@ -1,0 +1,1 @@
+{"devDependencies":{"typescript":"^5.9.0","vitest":"^3.2.0","zod":"^4.1.0"},"name":"fittrack-phone-input-e2e","private":true,"scripts":{"test":"vitest run","typecheck":"tsc --noEmit"},"type":"module","version":"1.0.0"}

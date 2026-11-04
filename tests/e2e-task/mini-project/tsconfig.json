@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["vitest"]
+  },
+  // components/*.tsx import react-native (not installed in this logic-only
+  // harness); they are covered by code-reviewer UI checklist instead.
+  // See PERFORMANCE-REVIEW.md.
+  "include": ["lib", "__tests__"]
+}

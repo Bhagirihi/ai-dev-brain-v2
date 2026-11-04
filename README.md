@@ -38,3 +38,25 @@ v1 remains the mid-level kit: Dhruv as senior/tech lead, the brain doing
 the volume, asking before assuming, escalating after 3 failed attempts,
 never shipping to production solo. v2 changes the brain's authority to
 senior level; it does not change who ships to production.
+
+## Easy setup (v1 kit, at this repo's root)
+
+The complete v1 kit is in this repo, so no zip is needed:
+
+```bash
+git clone https://github.com/Bhagirihi/ai-dev-brain-v2.git ~/dev/ai-dev-brain-v2
+cp -r ~/dev/ai-dev-brain-v2/brain-template ~/dev/my-project/brain
+bash ~/dev/ai-dev-brain-v2/integrations/setup.sh \
+  --kit-path ~/dev/ai-dev-brain-v2 \
+  --project ~/dev/my-project
+```
+
+`setup.sh` verifies the kit path, then writes `AGENTS.md` and
+`.cursor/rules/dev-brain.mdc` into the project with that real path
+substituted. Then start Claude Code in the project (`cd ~/dev/my-project
+&& claude`) and tell it to follow `AGENTS.md` session start.
+
+Kit layout at the root: `core/` (rules, playbooks, package registry),
+`brain-template/`, `skills/` (sow-reviewer, package-picker, reuse-ladder,
+code-reviewer, qa-runner, debugger), `PIPELINE.md`, `integrations/`,
+`tools/`, `tests/`. Research for the senior upgrade lives in `research/`.
