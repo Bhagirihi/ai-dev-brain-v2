@@ -60,3 +60,15 @@ Kit layout at the root: `core/` (rules, playbooks, package registry),
 `brain-template/`, `skills/` (sow-reviewer, package-picker, reuse-ladder,
 code-reviewer, qa-runner, debugger), `PIPELINE.md`, `integrations/`,
 `tools/`, `tests/`. Research for the senior upgrade lives in `research/`.
+
+## Obsidian brain (v2, senior)
+
+The senior brain is also an Obsidian vault in `obsidian/` — open that
+folder as a vault in Obsidian (desktop/mobile) and start at
+`obsidian/Home.md`. 21 notes: senior charter, house style, Expo/React
+Native, Next.js/React, backend & payments, performance & native bridging,
+testing & QA, package registry, gotchas, public sources, skills, and one
+note per project (Rasoi, Shubh Muhurat, DeedDesk, GetResumeScore, Smart
+Habit Planner, Midnight Countdown, GarbaPasses, Trivense). Plain Markdown,
+`[[wikilinks]]`, frontmatter + tags, no plugins needed. See
+`obsidian/How-to-Use-Obsidian.md`.
