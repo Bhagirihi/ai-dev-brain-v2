@@ -19,6 +19,12 @@ This vault is the **senior (7-year) AI Dev Brain** for Dhruv: a React Native / E
 - [[Skills]] — the 6 skills and when to invoke each one
 - [[How-to-Use-Obsidian]] — opening this folder as a vault, Graph / Search / Tags / Backlinks, and how Claude Code reads it
 
+## Review 2026-12-04 — real evidence (evaluation response)
+
+- [[Play-Store-Review-2026-12-04]] — read-only review of all five Play apps + DeedDesk: head SHA, one source file per app read in full, one risk + one strength per app (file + line), Play status per MEMORY with dates. No Play Console was opened — Play claims are labelled, not live-verified.
+- [[Architecture-Decisions]] — ADR-001: Rasoi state is React Context + AsyncStorage, no state library — options, trade-offs, decision, with file citations.
+- [[Accuracy-Log]] — the claim log: every load-bearing claim marked VERIFIED / NOT VERIFIED / CORRECTED with evidence and date. The 2026-12-04 evaluation's flagged claims (Detox/RN 0.88, FlashList/Reanimated/MMKV, Next 16 Cache Components, live RLS/RevenueCat/Razorpay/Sentry) are all in there as NOT VERIFIED. One executed gate is in: Shubh typecheck PASS on the local tree only.
+
 ## The stack notes
 
 - [[Expo-React-Native]] — Expo SDK 58 / RN 0.88, New Architecture, Expo Go limits, OTA
@@ -40,6 +46,7 @@ This vault is the **senior (7-year) AI Dev Brain** for Dhruv: a React Native / E
 - [[Projects/Midnight-Countdown]] — Expo 58, local-only "A Day Away"
 - [[Projects/GarbaPasses]] — Next.js 14, React 18, plain JS, minimal on purpose
 - [[Projects/Trivense]] — Expo 54, React Navigation 7, Supabase + Google Sign-In
+- [[Projects/NutriScan]] — Expo 58, Firebase auth, Sentry — formerly ScanRisk, renamed 3 Dec 2026
 
 ## How to use this vault in Obsidian
 
